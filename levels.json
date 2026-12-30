@@ -1,0 +1,9 @@
+[
+ {"count":10,"city":0,"nodes":1,"ring":false,"goal":12,"spacing":5.3},
+ {"count":10,"city":1,"nodes":1,"ring":false,"goal":33,"spacing":4.6},
+ {"count":10,"city":1,"nodes":1,"ring":false,"goal":54,"spacing":3.95},
+ {"count":5,"city":2,"nodes":2,"ring":false,"goal":80,"spacing":4.8},
+ {"count":5,"city":3,"nodes":2,"ring":false,"goal":94,"spacing":4.4},
+ {"count":5,"city":4,"nodes":2,"ring":true,"goal":102,"spacing":5.3},
+ {"count":5,"city":5,"nodes":3,"ring":true,"goal":122,"spacing":5.6}
+]
